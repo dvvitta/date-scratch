@@ -1,0 +1,31 @@
+name: date_scratch
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  scratcher: ^2.5.0
+  confetti: ^0.8.0
+  provider: ^6.1.2
+  audioplayers: ^6.0.0 # Package musik
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# Bagian khusus konfigurasi Flutter
+flutter:
+  uses-material-design: true
+
+  # Folder tempat kamu menyimpan file MP3 (backsound.mp3)
+  assets:
+    - assets/audio/
